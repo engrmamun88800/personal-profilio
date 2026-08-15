@@ -1,0 +1,202 @@
+I can see a few issues in your CSS file that need fixing:
+
+1. **Typo in selector**: Line with `munu ul li a` should be `.menu ul li a` (missing the dot)
+2. **Hover selector issue**: `.menu ul li :hover` should be `.menu ul li a:hover` (target the link, not the space after it)
+
+Here's the corrected code:
+
+````css
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+header{
+    background-color: rgb(113, 128, 128);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 15px;
+}
+.logo h1{
+    font-size: 24px;
+    font-family: fantasy;
+    letter-spacing: 2px;
+    font-weight: 100;
+    color: rgb(7, 7, 74);
+}
+.menu ul{
+    display: flex;
+    font-size: 20px;
+    gap: 15px;
+}
+.menu ul li{
+    list-style: none;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: black;
+}
+.menu ul li a:hover{ color: brown;}
+.introduction{
+    background-color: #f5f5f5;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.introduction h2{
+    font-size: 28px;
+    color: rgb(7, 7, 74);
+    margin-bottom: 15px;
+}
+.introduction p{
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+}
+.introduction img{
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+}
+.btn{
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: rgb(7, 7, 74);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.btn:hover{
+    background-color: brown;
+    transform: scale(1.05);
+}
+
+/* About Section Style */
+.about-section {
+  padding: 80px 20px;
+  background-color: #f9f9f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.about-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Profile Image */
+.about-image {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* About Content */
+.about-content {
+  flex: 1.2;
+  min-width: 300px;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.about-content .intro {
+  font-size: 18px;
+  font-weight: 600;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+.about-content .description {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Stats */
+.about-stats {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.stat-item h3 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.stat-item p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Buttons */
+.about-btn {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.primary-btn {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.primary-btn:hover {
+  background-color: #0056b3;
+}
+
+.secondary-btn {
+  border: 2px solid #007bff;
+  color: #007bff;
+}
+
+.secondary-btn:hover {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-stats {
+    justify-content: center;
+  }
+
+  .about-btn {
+    justify-content: center;
+  }
+}
